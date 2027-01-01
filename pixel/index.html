@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>像素工坊 · 魂环配色工坊</title>
+<script>if(location.pathname.endsWith("/pixel")){const base=document.createElement("base");base.href=location.pathname+"/";document.head.append(base)}</script>
+<link rel="stylesheet" href="../assets/workshop.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>魂环配色工坊<span>Soul Ring Tinter</span></h1>
+    <div class="sub">选一个年限主题色，实时渲染出对应颜色的魂环；再切到像素工坊，把它一键转成可调分辨率的像素画</div>
+  </header>
+
+  <div class="tabs">
+    <button data-tab="tint"><svg class="menu-art menu-icon" aria-hidden="true" focusable="false" viewBox="0 0 22 22" style="width:2.2em" shape-rendering="crispEdges"><path fill="#302037" d="M8 1h6v1H8ZM6 2h2v1H6ZM14 2h2v1H14ZM4 3h2v1H4ZM16 3h2v1H16ZM3 4h1v1H3ZM18 4h2v1H18ZM2 5h1v1H2ZM19 5h1v1H19ZM2 6h1v1H2ZM20 6h1v1H20ZM1 7h1v1H1ZM20 7h1v1H20ZM1 8h1v1H1ZM20 8h1v1H20ZM1 9h1v1H1ZM19 9h1v1H19ZM1 10h1v1H1ZM15 10h4v1H15ZM1 11h1v1H1ZM11 11h4v1H11ZM19 11h2v1H19ZM1 12h1v1H1ZM10 12h1v1H10ZM17 12h2v1H17ZM20 12h1v1H20ZM2 13h1v1H2ZM10 13h1v1H10ZM16 13h1v1H16ZM20 13h1v1H20ZM2 14h1v1H2ZM11 14h1v1H11ZM15 14h1v1H15ZM19 14h1v1H19ZM3 15h1v1H3ZM12 15h1v1H12ZM14 15h1v1H14ZM18 15h1v1H18ZM4 16h1v1H4ZM12 16h2v1H12ZM17 16h1v1H17ZM5 17h1v1H5ZM11 17h2v1H11ZM16 17h1v1H16ZM6 18h5v1H6ZM13 18h3v1H13ZM8 19h2v1H8ZM13 19h1v1H13ZM7 20h1v1H7ZM12 20h1v1H12ZM7 21h5v1H7Z"/><path fill="#fff5cd" d="M8 2h1v1H8ZM6 3h2v1H6ZM4 4h2v1H4ZM15 4h2v1H15ZM3 5h1v1H3ZM14 5h1v1H14ZM2 7h1v1H2ZM2 8h1v1H2ZM19 12h1v1H19ZM17 13h1v1H17ZM16 14h1v1H16ZM15 15h1v1H15ZM13 17h1v1H13Z"/><path fill="#ffcf76" d="M9 2h5v1H9ZM8 3h2v1H8ZM12 3h4v1H12ZM6 4h3v1H6ZM13 4h2v1H13ZM17 4h1v1H17ZM4 5h2v1H4ZM8 5h2v1H8ZM13 5h1v1H13ZM3 6h2v1H3ZM8 6h2v1H8ZM12 6h2v1H12ZM3 7h2v1H3ZM8 7h7v1H8ZM3 8h12v1H3ZM2 9h2v1H2ZM6 9h5v1H6ZM2 10h2v1H2ZM7 10h2v1H7ZM2 11h2v1H2ZM6 11h2v1H6ZM2 12h5v1H2ZM3 13h2v1H3ZM18 13h1v1H18ZM3 14h1v1H3ZM17 14h1v1H17ZM16 15h1v1H16Z"/><path fill="#ff97a1" d="M10 3h2v1H10ZM9 4h2v1H9ZM11 18h1v1H11Z"/><path fill="#ed5264" d="M11 4h2v1H11ZM10 5h2v1H10ZM12 18h1v1H12ZM10 19h2v1H10ZM8 20h2v1H8Z"/><path fill="#73e39e" d="M6 5h2v1H6ZM5 6h2v1H5Z"/><path fill="#a32e56" d="M12 5h1v1H12ZM10 6h2v1H10ZM12 19h1v1H12ZM10 20h2v1H10Z"/><path fill="#fc8360" d="M15 5h2v1H15ZM14 6h2v1H14Z"/><path fill="#d67c4c" d="M17 5h1v1H17ZM16 6h1v1H16ZM19 6h1v1H19ZM15 7h1v1H15ZM19 7h1v1H19ZM18 8h1v1H18ZM15 9h2v1H15ZM11 10h1v1H11ZM19 13h1v1H19ZM9 14h1v1H9ZM18 14h1v1H18ZM10 15h1v1H10ZM17 15h1v1H17ZM10 16h1v1H10ZM16 16h1v1H16ZM6 17h4v1H6Z"/><path fill="#f7a655" d="M18 5h1v1H18ZM18 6h1v1H18ZM17 7h2v1H17ZM15 8h3v1H15ZM11 9h4v1H11ZM9 10h2v1H9ZM8 11h2v1H8ZM7 12h2v1H7ZM6 13h3v1H6ZM7 14h2v1H7ZM7 15h3v1H7ZM5 16h5v1H5Z"/><path fill="#259994" d="M7 6h1v1H7ZM5 7h3v1H5Z"/><path fill="#995054" d="M17 6h1v1H17ZM16 7h1v1H16ZM19 8h1v1H19ZM17 9h2v1H17ZM12 10h3v1H12ZM10 11h1v1H10ZM9 12h1v1H9ZM9 13h1v1H9ZM10 14h1v1H10ZM11 15h1v1H11ZM11 16h1v1H11ZM10 17h1v1H10Z"/><path fill="#7feaff" d="M4 9h2v1H4ZM4 10h1v1H4ZM14 16h1v1H14ZM14 17h1v1H14Z"/><path fill="#3ca4d8" d="M5 10h2v1H5ZM4 11h2v1H4ZM15 16h1v1H15ZM15 17h1v1H15Z"/><path fill="#a895ff" d="M5 13h1v1H5ZM4 14h2v1H4Z"/><path fill="#7258c8" d="M6 14h1v1H6ZM4 15h3v1H4Z"/></svg><svg class="menu-art menu-name" aria-hidden="true" focusable="false" viewBox="0 0 72 14" style="width:7.2em" shape-rendering="crispEdges"><path fill="currentColor" d="M0 0h7v1H0ZM9 0h5v1H9ZM23 0h2v1H23ZM66 0h1v1H66ZM2 1h1v1H2ZM4 1h1v1H4ZM13 1h1v1H13ZM22 1h8v1H22ZM39 1h13v1H39ZM59 1h1v1H59ZM67 1h1v1H67ZM2 2h1v1H2ZM4 2h1v1H4ZM13 2h1v1H13ZM21 2h2v1H21ZM28 2h2v1H28ZM45 2h1v1H45ZM59 2h1v1H59ZM0 3h7v1H0ZM13 3h1v1H13ZM20 3h2v1H20ZM27 3h2v1H27ZM45 3h1v1H45ZM59 3h1v1H59ZM62 3h10v1H62ZM0 4h1v1H0ZM2 4h1v1H2ZM4 4h1v1H4ZM6 4h1v1H6ZM13 4h1v1H13ZM19 4h2v1H19ZM26 4h2v1H26ZM45 4h1v1H45ZM57 4h5v1H57ZM65 4h1v1H65ZM0 5h1v1H0ZM2 5h1v1H2ZM4 5h1v1H4ZM6 5h1v1H6ZM9 5h5v1H9ZM21 5h11v1H21ZM45 5h1v1H45ZM59 5h1v1H59ZM65 5h1v1H65ZM0 6h1v1H0ZM2 6h1v1H2ZM4 6h1v1H4ZM6 6h1v1H6ZM9 6h1v1H9ZM21 6h1v1H21ZM26 6h1v1H26ZM31 6h1v1H31ZM45 6h1v1H45ZM59 6h1v1H59ZM65 6h6v1H65ZM0 7h2v1H0ZM4 7h3v1H4ZM9 7h1v1H9ZM21 7h1v1H21ZM26 7h1v1H26ZM31 7h1v1H31ZM45 7h1v1H45ZM59 7h1v1H59ZM65 7h1v1H65ZM70 7h1v1H70ZM0 8h1v1H0ZM6 8h1v1H6ZM9 8h1v1H9ZM21 8h1v1H21ZM26 8h1v1H26ZM31 8h1v1H31ZM45 8h1v1H45ZM59 8h1v1H59ZM65 8h1v1H65ZM70 8h1v1H70ZM0 9h7v1H0ZM9 9h1v1H9ZM21 9h11v1H21ZM45 9h1v1H45ZM59 9h1v1H59ZM61 9h2v1H61ZM65 9h1v1H65ZM70 9h1v1H70ZM0 10h1v1H0ZM6 10h1v1H6ZM9 10h1v1H9ZM21 10h1v1H21ZM45 10h1v1H45ZM59 10h2v1H59ZM64 10h1v1H64ZM70 10h1v1H70ZM0 11h1v1H0ZM6 11h1v1H6ZM9 11h1v1H9ZM14 11h1v1H14ZM21 11h1v1H21ZM32 11h1v1H32ZM45 11h1v1H45ZM57 11h2v1H57ZM64 11h1v1H64ZM70 11h1v1H70ZM0 12h7v1H0ZM9 12h1v1H9ZM14 12h1v1H14ZM21 12h1v1H21ZM32 12h1v1H32ZM38 12h15v1H38ZM63 12h1v1H63ZM70 12h1v1H70ZM0 13h1v1H0ZM6 13h1v1H6ZM10 13h4v1H10ZM22 13h10v1H22ZM62 13h1v1H62ZM67 13h3v1H67Z"/></svg><b>01</b><span>配色工坊<em>调色 · 材质 · 导出透明 PNG</em></span></button>
+    <button data-tab="pixel" class="on"><svg class="menu-art menu-icon" aria-hidden="true" focusable="false" viewBox="0 0 22 22" style="width:2.2em" shape-rendering="crispEdges"><path fill="#302037" d="M2 2h18v1H2ZM1 3h1v1H1ZM20 3h1v1H20ZM1 4h1v1H1ZM20 4h1v1H20ZM1 5h1v1H1ZM20 5h1v1H20ZM1 6h1v1H1ZM20 6h1v1H20ZM1 7h1v1H1ZM20 7h1v1H20ZM1 8h1v1H1ZM20 8h1v1H20ZM1 9h1v1H1ZM20 9h1v1H20ZM1 10h1v1H1ZM20 10h1v1H20ZM1 11h1v1H1ZM20 11h1v1H20ZM1 12h1v1H1ZM20 12h1v1H20ZM1 13h1v1H1ZM20 13h1v1H20ZM1 14h1v1H1ZM20 14h1v1H20ZM1 15h1v1H1ZM20 15h1v1H20ZM1 16h1v1H1ZM20 16h1v1H20ZM1 17h1v1H1ZM20 17h1v1H20ZM1 18h1v1H1ZM20 18h1v1H20ZM2 19h18v1H2Z"/><path fill="#fff5cd" d="M2 3h17v1H2ZM2 4h1v1H2ZM2 5h1v1H2ZM2 6h1v1H2ZM14 6h1v1H14ZM2 7h1v1H2ZM2 8h1v1H2ZM13 8h3v1H13ZM2 9h1v1H2ZM12 9h5v1H12ZM2 10h1v1H2ZM12 10h5v1H12ZM2 11h1v1H2ZM13 11h3v1H13ZM2 12h1v1H2ZM2 13h1v1H2ZM2 14h1v1H2ZM2 15h1v1H2ZM2 16h1v1H2Z"/><path fill="#ffd6ab" d="M19 3h1v1H19ZM19 4h1v1H19ZM19 5h1v1H19ZM19 6h1v1H19ZM19 7h1v1H19ZM19 8h1v1H19ZM19 9h1v1H19ZM19 10h1v1H19ZM19 11h1v1H19ZM19 12h1v1H19ZM19 13h1v1H19ZM19 14h1v1H19ZM19 15h1v1H19ZM19 16h1v1H19ZM2 17h18v1H2Z"/><path fill="#653850" d="M3 4h16v1H3ZM3 5h1v1H3ZM18 5h1v1H18ZM3 6h1v1H3ZM18 6h1v1H18ZM3 7h1v1H3ZM18 7h1v1H18ZM3 8h1v1H3ZM18 8h1v1H18ZM3 9h1v1H3ZM18 9h1v1H18ZM3 10h1v1H3ZM18 10h1v1H18ZM3 11h1v1H3ZM18 11h1v1H18ZM3 12h1v1H3ZM18 12h1v1H18ZM3 13h1v1H3ZM18 13h1v1H18ZM3 14h1v1H3ZM18 14h1v1H18ZM3 15h1v1H3ZM18 15h1v1H18ZM3 16h16v1H3Z"/><path fill="#3c3678" d="M4 5h2v1H4ZM7 5h3v1H7ZM11 5h1v1H11ZM13 5h3v1H13ZM17 5h1v1H17ZM7 10h2v1H7ZM6 11h1v1H6ZM9 11h1v1H9ZM5 12h1v1H5ZM10 12h1v1H10ZM13 12h2v1H13ZM4 13h1v1H4ZM11 13h2v1H11ZM15 13h1v1H15ZM10 14h1v1H10ZM16 14h2v1H16ZM9 15h1v1H9Z"/><path fill="#543f9a" d="M6 5h1v1H6ZM10 5h1v1H10ZM12 5h1v1H12ZM16 5h1v1H16ZM4 6h1v1H4ZM8 6h6v1H8ZM15 6h1v1H15ZM17 6h1v1H17ZM11 7h1v1H11ZM13 7h1v1H13Z"/><path fill="#7258c8" d="M5 6h1v1H5ZM16 6h1v1H16ZM4 7h1v1H4ZM8 7h3v1H8ZM12 7h1v1H12ZM14 7h1v1H14ZM16 7h2v1H16ZM7 8h2v1H7Z"/><path fill="#a895ff" d="M6 6h2v1H6ZM5 7h3v1H5ZM15 7h1v1H15Z"/><path fill="#a15d90" d="M4 8h3v1H4ZM9 8h4v1H9ZM16 8h2v1H16ZM6 9h6v1H6Z"/><path fill="#ff97a1" d="M4 9h2v1H4ZM17 9h1v1H17ZM4 10h3v1H4ZM9 10h3v1H9ZM17 10h1v1H17Z"/><path fill="#fc8360" d="M4 11h2v1H4ZM10 11h3v1H10ZM16 11h2v1H16Z"/><path fill="#259994" d="M7 11h1v1H7ZM6 12h2v1H6ZM6 13h3v1H6ZM13 13h2v1H13ZM7 14h3v1H7ZM12 14h3v1H12ZM13 15h2v1H13ZM17 15h1v1H17Z"/><path fill="#73e39e" d="M8 11h1v1H8ZM8 12h2v1H8ZM9 13h2v1H9ZM15 14h1v1H15ZM15 15h2v1H15Z"/><path fill="#ffcf76" d="M4 12h1v1H4ZM11 12h2v1H11ZM15 12h3v1H15ZM16 13h2v1H16Z"/><path fill="#327046" d="M5 13h1v1H5ZM5 14h2v1H5ZM11 14h1v1H11ZM6 15h2v1H6ZM10 15h2v1H10Z"/><path fill="#235050" d="M4 14h1v1H4ZM4 15h2v1H4ZM8 15h1v1H8ZM12 15h1v1H12Z"/><path fill="#d67c4c" d="M2 18h18v1H2Z"/></svg><svg class="menu-art menu-name" aria-hidden="true" focusable="false" viewBox="0 0 72 14" style="width:7.2em" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h1v1H3ZM7 0h1v1H7ZM26 0h1v1H26ZM66 0h1v1H66ZM3 1h1v1H3ZM7 1h6v1H7ZM20 1h13v1H20ZM39 1h13v1H39ZM59 1h1v1H59ZM67 1h1v1H67ZM2 2h1v1H2ZM6 2h1v1H6ZM11 2h1v1H11ZM26 2h1v1H26ZM45 2h1v1H45ZM59 2h1v1H59ZM2 3h1v1H2ZM5 3h9v1H5ZM21 3h11v1H21ZM45 3h1v1H45ZM59 3h1v1H59ZM62 3h10v1H62ZM1 4h2v1H1ZM5 4h1v1H5ZM9 4h1v1H9ZM13 4h1v1H13ZM26 4h1v1H26ZM45 4h1v1H45ZM57 4h5v1H57ZM65 4h1v1H65ZM0 5h1v1H0ZM2 5h1v1H2ZM5 5h9v1H5ZM19 5h15v1H19ZM45 5h1v1H45ZM59 5h1v1H59ZM65 5h1v1H65ZM2 6h1v1H2ZM8 6h1v1H8ZM25 6h1v1H25ZM29 6h1v1H29ZM45 6h1v1H45ZM59 6h1v1H59ZM65 6h6v1H65ZM2 7h1v1H2ZM6 7h2v1H6ZM9 7h1v1H9ZM13 7h1v1H13ZM23 7h6v1H23ZM31 7h1v1H31ZM45 7h1v1H45ZM59 7h1v1H59ZM65 7h1v1H65ZM70 7h1v1H70ZM2 8h1v1H2ZM4 8h2v1H4ZM8 8h1v1H8ZM10 8h1v1H10ZM12 8h1v1H12ZM26 8h1v1H26ZM32 8h1v1H32ZM45 8h1v1H45ZM59 8h1v1H59ZM65 8h1v1H65ZM70 8h1v1H70ZM2 9h1v1H2ZM6 9h2v1H6ZM10 9h2v1H10ZM20 9h14v1H20ZM45 9h1v1H45ZM59 9h1v1H59ZM61 9h2v1H61ZM65 9h1v1H65ZM70 9h1v1H70ZM2 10h1v1H2ZM4 10h2v1H4ZM9 10h2v1H9ZM12 10h1v1H12ZM26 10h1v1H26ZM45 10h1v1H45ZM59 10h2v1H59ZM64 10h1v1H64ZM70 10h1v1H70ZM2 11h1v1H2ZM7 11h2v1H7ZM10 11h1v1H10ZM13 11h1v1H13ZM22 11h2v1H22ZM26 11h1v1H26ZM29 11h2v1H29ZM45 11h1v1H45ZM57 11h2v1H57ZM64 11h1v1H64ZM70 11h1v1H70ZM2 12h1v1H2ZM5 12h2v1H5ZM10 12h1v1H10ZM14 12h1v1H14ZM20 12h2v1H20ZM26 12h1v1H26ZM31 12h2v1H31ZM38 12h15v1H38ZM63 12h1v1H63ZM70 12h1v1H70ZM2 13h1v1H2ZM8 13h2v1H8ZM24 13h3v1H24ZM62 13h1v1H62ZM67 13h3v1H67Z"/></svg><b>02</b><span>像素工坊<em>分辨率 · 调色板 · 抖动</em></span></button>
+    <button data-tab="mini"><svg class="menu-art menu-icon" aria-hidden="true" focusable="false" viewBox="0 0 22 22" style="width:2.2em" shape-rendering="crispEdges"><path fill="#302037" d="M10 0h2v1H10ZM8 1h2v1H8ZM12 1h2v1H12ZM6 2h2v1H6ZM14 2h2v1H14ZM4 3h2v1H4ZM16 3h2v1H16ZM2 4h2v1H2ZM18 4h2v1H18ZM1 5h1v1H1ZM20 5h1v1H20ZM1 6h1v1H1ZM20 6h1v1H20ZM1 7h1v1H1ZM20 7h1v1H20ZM1 8h1v1H1ZM20 8h1v1H20ZM1 9h1v1H1ZM20 9h1v1H20ZM1 10h1v1H1ZM20 10h1v1H20ZM1 11h1v1H1ZM20 11h1v1H20ZM1 12h1v1H1ZM20 12h1v1H20ZM1 13h1v1H1ZM20 13h1v1H20ZM1 14h1v1H1ZM10 14h1v1H10ZM20 14h1v1H20ZM1 15h1v1H1ZM10 15h1v1H10ZM20 15h1v1H20ZM2 16h2v1H2ZM10 16h1v1H10ZM18 16h2v1H18ZM4 17h2v1H4ZM10 17h1v1H10ZM16 17h2v1H16ZM6 18h2v1H6ZM10 18h1v1H10ZM14 18h2v1H14ZM8 19h3v1H8ZM12 19h2v1H12ZM10 20h2v1H10Z"/><path fill="#ccf26b" d="M10 1h2v1H10ZM8 2h4v1H8ZM13 2h1v1H13ZM6 3h2v1H6ZM10 3h1v1H10ZM13 3h3v1H13ZM4 4h3v1H4ZM12 4h1v1H12ZM15 4h1v1H15ZM17 4h1v1H17ZM2 5h2v1H2ZM5 5h1v1H5ZM8 5h1v1H8ZM4 6h2v1H4ZM13 6h1v1H13ZM6 7h2v1H6ZM8 8h2v1H8Z"/><path fill="#85c642" d="M12 2h1v1H12ZM8 3h2v1H8ZM11 3h2v1H11ZM7 4h5v1H7ZM13 4h2v1H13ZM16 4h1v1H16ZM4 5h1v1H4ZM6 5h2v1H6ZM9 5h7v1H9ZM17 5h1v1H17ZM19 5h1v1H19ZM2 6h2v1H2ZM6 6h7v1H6ZM14 6h1v1H14ZM2 7h4v1H2ZM8 7h3v1H8ZM12 7h1v1H12ZM3 8h5v1H3ZM10 8h1v1H10ZM6 9h4v1H6ZM7 10h3v1H7ZM9 11h1v1H9Z"/><path fill="#4f953d" d="M16 5h1v1H16ZM18 5h1v1H18ZM15 6h3v1H15ZM11 7h1v1H11ZM13 7h3v1H13ZM18 7h1v1H18ZM2 8h1v1H2ZM11 8h3v1H11ZM16 8h2v1H16ZM3 9h3v1H3ZM10 9h2v1H10ZM14 9h3v1H14ZM5 10h2v1H5ZM10 10h1v1H10ZM12 10h3v1H12ZM7 11h2v1H7ZM10 11h1v1H10ZM12 11h1v1H12ZM9 12h2v1H9Z"/><path fill="#327046" d="M18 6h2v1H18ZM16 7h2v1H16ZM19 7h1v1H19ZM14 8h2v1H14ZM18 8h2v1H18ZM2 9h1v1H2ZM12 9h2v1H12ZM17 9h1v1H17ZM3 10h2v1H3ZM11 10h1v1H11ZM16 10h1v1H16ZM5 11h2v1H5ZM11 11h1v1H11ZM13 11h2v1H13ZM7 12h2v1H7ZM11 12h1v1H11ZM9 13h2v1H9Z"/><path fill="#235050" d="M18 9h2v1H18ZM15 10h1v1H15ZM15 11h1v1H15ZM12 12h1v1H12ZM11 13h1v1H11Z"/><path fill="#d67c4c" d="M2 10h1v1H2ZM3 11h1v1H3ZM2 12h1v1H2ZM4 12h2v1H4ZM2 13h2v1H2ZM5 13h2v1H5ZM4 14h2v1H4ZM7 14h1v1H7ZM9 14h1v1H9ZM2 15h3v1H2ZM6 15h2v1H6ZM9 15h1v1H9ZM5 16h1v1H5ZM7 16h1v1H7ZM9 16h1v1H9ZM6 17h2v1H6Z"/><path fill="#643740" d="M17 10h3v1H17ZM16 11h1v1H16ZM19 11h1v1H19ZM13 12h1v1H13ZM16 12h2v1H16ZM19 12h1v1H19ZM12 13h4v1H12ZM19 13h1v1H19ZM11 14h1v1H11ZM14 14h3v1H14ZM18 14h2v1H18ZM11 15h1v1H11ZM13 15h2v1H13ZM16 15h2v1H16ZM19 15h1v1H19ZM11 16h3v1H11ZM15 16h1v1H15ZM17 16h1v1H17ZM11 17h1v1H11ZM13 17h3v1H13ZM11 18h3v1H11ZM11 19h1v1H11Z"/><path fill="#f7a655" d="M2 11h1v1H2ZM3 12h1v1H3ZM7 13h1v1H7ZM2 14h1v1H2ZM6 14h1v1H6ZM4 16h1v1H4Z"/><path fill="#9c553f" d="M4 11h1v1H4ZM17 11h2v1H17ZM6 12h1v1H6ZM14 12h2v1H14ZM4 13h1v1H4ZM8 13h1v1H8ZM16 13h2v1H16ZM3 14h1v1H3ZM8 14h1v1H8ZM12 14h2v1H12ZM5 15h1v1H5ZM8 15h1v1H8ZM12 15h1v1H12ZM15 15h1v1H15ZM6 16h1v1H6ZM8 16h1v1H8ZM14 16h1v1H14ZM8 17h2v1H8ZM12 17h1v1H12ZM8 18h2v1H8Z"/><path fill="#653850" d="M18 12h1v1H18ZM18 13h1v1H18ZM17 14h1v1H17ZM18 15h1v1H18ZM16 16h1v1H16Z"/></svg><svg class="menu-art menu-name" aria-hidden="true" focusable="false" viewBox="0 0 110 14" style="width:11em" shape-rendering="crispEdges"><path fill="currentColor" d="M2 0h1v1H2ZM9 0h1v1H9ZM22 0h1v1H22ZM26 0h1v1H26ZM44 0h1v1H44ZM49 0h1v1H49ZM59 0h11v1H59ZM79 0h1v1H79ZM84 0h1v1H84ZM87 0h1v1H87ZM3 1h1v1H3ZM6 1h1v1H6ZM9 1h1v1H9ZM12 1h1v1H12ZM22 1h1v1H22ZM26 1h1v1H26ZM40 1h1v1H40ZM44 1h1v1H44ZM49 1h1v1H49ZM59 1h1v1H59ZM64 1h1v1H64ZM69 1h1v1H69ZM79 1h1v1H79ZM84 1h1v1H84ZM88 1h1v1H88ZM95 1h6v1H95ZM102 1h6v1H102ZM7 2h1v1H7ZM9 2h1v1H9ZM11 2h1v1H11ZM21 2h1v1H21ZM25 2h9v1H25ZM40 2h1v1H40ZM44 2h1v1H44ZM49 2h1v1H49ZM59 2h1v1H59ZM64 2h1v1H64ZM69 2h1v1H69ZM78 2h1v1H78ZM84 2h1v1H84ZM97 2h1v1H97ZM107 2h1v1H107ZM9 3h1v1H9ZM21 3h1v1H21ZM25 3h1v1H25ZM33 3h1v1H33ZM40 3h1v1H40ZM44 3h1v1H44ZM49 3h1v1H49ZM59 3h11v1H59ZM78 3h1v1H78ZM84 3h1v1H84ZM89 3h2v1H89ZM97 3h1v1H97ZM103 3h1v1H103ZM107 3h1v1H107ZM5 4h9v1H5ZM20 4h2v1H20ZM24 4h1v1H24ZM29 4h1v1H29ZM32 4h1v1H32ZM38 4h15v1H38ZM59 4h1v1H59ZM64 4h1v1H64ZM69 4h1v1H69ZM77 4h2v1H77ZM84 4h5v1H84ZM96 4h1v1H96ZM103 4h1v1H103ZM107 4h1v1H107ZM0 5h3v1H0ZM8 5h3v1H8ZM19 5h1v1H19ZM21 5h1v1H21ZM29 5h1v1H29ZM40 5h1v1H40ZM44 5h1v1H44ZM49 5h1v1H49ZM59 5h1v1H59ZM64 5h1v1H64ZM69 5h1v1H69ZM76 5h1v1H76ZM78 5h1v1H78ZM80 5h4v1H80ZM85 5h1v1H85ZM96 5h5v1H96ZM103 5h1v1H103ZM107 5h1v1H107ZM2 6h1v1H2ZM7 6h1v1H7ZM9 6h1v1H9ZM11 6h1v1H11ZM21 6h1v1H21ZM29 6h1v1H29ZM40 6h1v1H40ZM44 6h1v1H44ZM49 6h1v1H49ZM59 6h11v1H59ZM78 6h1v1H78ZM85 6h1v1H85ZM95 6h2v1H95ZM100 6h1v1H100ZM103 6h1v1H103ZM107 6h1v1H107ZM2 7h1v1H2ZM6 7h1v1H6ZM9 7h1v1H9ZM12 7h1v1H12ZM21 7h1v1H21ZM26 7h1v1H26ZM29 7h1v1H29ZM31 7h1v1H31ZM40 7h1v1H40ZM44 7h1v1H44ZM49 7h1v1H49ZM62 7h1v1H62ZM66 7h1v1H66ZM78 7h1v1H78ZM85 7h1v1H85ZM96 7h1v1H96ZM100 7h1v1H100ZM103 7h7v1H103ZM2 8h1v1H2ZM5 8h1v1H5ZM9 8h1v1H9ZM13 8h1v1H13ZM21 8h1v1H21ZM26 8h1v1H26ZM29 8h1v1H29ZM32 8h1v1H32ZM40 8h1v1H40ZM44 8h6v1H44ZM60 8h2v1H60ZM67 8h2v1H67ZM78 8h1v1H78ZM86 8h1v1H86ZM96 8h1v1H96ZM100 8h1v1H100ZM109 8h1v1H109ZM2 9h1v1H2ZM9 9h1v1H9ZM21 9h1v1H21ZM25 9h1v1H25ZM29 9h1v1H29ZM32 9h1v1H32ZM40 9h1v1H40ZM44 9h1v1H44ZM49 9h1v1H49ZM58 9h2v1H58ZM62 9h1v1H62ZM66 9h1v1H66ZM69 9h2v1H69ZM78 9h1v1H78ZM86 9h1v1H86ZM96 9h1v1H96ZM100 9h1v1H100ZM102 9h6v1H102ZM109 9h1v1H109ZM2 10h1v1H2ZM9 10h1v1H9ZM21 10h1v1H21ZM24 10h1v1H24ZM29 10h1v1H29ZM33 10h1v1H33ZM40 10h1v1H40ZM57 10h1v1H57ZM62 10h1v1H62ZM66 10h1v1H66ZM71 10h1v1H71ZM78 10h1v1H78ZM87 10h1v1H87ZM90 10h1v1H90ZM96 10h1v1H96ZM100 10h1v1H100ZM109 10h1v1H109ZM2 11h1v1H2ZM21 11h1v1H21ZM29 11h1v1H29ZM40 11h1v1H40ZM62 11h1v1H62ZM66 11h1v1H66ZM78 11h1v1H78ZM87 11h1v1H87ZM90 11h1v1H90ZM96 11h5v1H96ZM109 11h1v1H109ZM1 12h1v1H1ZM3 12h2v1H3ZM21 12h1v1H21ZM29 12h1v1H29ZM40 12h12v1H40ZM61 12h1v1H61ZM66 12h1v1H66ZM78 12h1v1H78ZM88 12h1v1H88ZM90 12h1v1H90ZM96 12h1v1H96ZM100 12h1v1H100ZM109 12h1v1H109ZM0 13h1v1H0ZM5 13h10v1H5ZM21 13h1v1H21ZM27 13h3v1H27ZM40 13h1v1H40ZM59 13h2v1H59ZM66 13h1v1H66ZM78 13h1v1H78ZM89 13h2v1H89ZM106 13h3v1H106Z"/></svg><b>03</b><span>迷你世界代码<em>像素画 → 水泥块 Lua</em></span></button>
+  </div>
+
+  <section id="panel-tint" hidden>
+  <div class="phead"><i></i><span><b>配色工坊</b>：选年限主题色 → 实时渲染魂环 → 导出透明 PNG。这里定好的颜色，就是板块二的素材。</span></div>
+  <div class="grid">
+    <div class="card">
+      <div class="stage dark" id="stage"><canvas id="preview" width="640" height="640"></canvas></div>
+      <div class="bgtabs">
+        <button data-bg="dark" class="on">深色背景</button>
+        <button data-bg="light">浅色背景</button>
+        <button data-bg="checker">透明棋盘</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>年限预设</h3>
+      <div class="presets" id="presets"></div>
+
+      <h3>自定义颜色</h3>
+      <div class="picker">
+        <input type="color" id="picker" value="#B15BFF">
+        <input type="text" id="hex" value="#B15BFF" maxlength="7" spellcheck="false">
+      </div>
+      <div class="quick" id="quick"></div>
+
+      <h3>材质母版</h3>
+      <div class="seg" id="baseSeg">
+        <button data-base="master" class="on">标准魂环</button>
+        <button data-base="black">暗黑魂环</button>
+      </div>
+
+      <h3>渲染参数</h3>
+      <div class="row"><label>染色强度</label><input type="range" id="strength" min="0" max="160" value="100"><span class="val" id="strengthV">1.00</span></div>
+      <div class="row"><label>能量峰值</label><input type="range" id="peak" min="30" max="90" value="60"><span class="val" id="peakV">0.60</span></div>
+      <div class="row"><label>高光保留</label><input type="range" id="core" min="60" max="99" value="86"><span class="val" id="coreV">0.86</span></div>
+      <div class="row"><label>辉光浓度</label><input type="range" id="glow" min="0" max="100" value="40"><span class="val" id="glowV">0.40</span></div>
+      <div class="row"><label>暗部提亮</label><input type="range" id="lift" min="0" max="40" value="15"><span class="val" id="liftV">0.15</span></div>
+      <div class="row"><label>暗部染色</label><input type="range" id="shadow" min="0" max="100" value="35"><span class="val" id="shadowV">0.35</span></div>
+      <div class="row"><label>高光保色</label><input type="range" id="hiKeep" min="0" max="100" value="35"><span class="val" id="hiKeepV">0.35</span></div>
+      <div class="mini" style="margin-top:2px">暗部提亮↑＝暗面不再压成黑紫；暗部染色↑＝烟雾暗区更贴主题色；高光保色↑＝最亮处不再发灰发白</div>
+
+      <div class="btns">
+        <button class="btn primary" id="export">导出透明 PNG</button>
+        <button class="btn ghost" id="exportAll">导出全部年限</button>
+      </div>
+      <div class="stat" id="stat">就绪</div>
+    </div>
+  </div>
+  </section>
+
+  <section id="panel-pixel">
+  <div class="phead"><i></i><span><b>像素工坊</b>：把上面调好的魂环（或任意上传的图片）像素化，自由调分辨率、调色板与抖动，导出像素图。</span></div>
+  <div class="grid">
+
+    <div class="card">
+      <div class="stage checker" id="pxStage"><canvas id="pxPreview" width="128" height="128"></canvas></div>
+      <div class="bgtabs" id="pxBg">
+        <button data-bg="dark">深色背景</button>
+        <button data-bg="light">浅色背景</button>
+        <button data-bg="checker" class="on">透明棋盘</button>
+      </div>
+      <div class="mini" id="pxZoom" style="margin-top:8px">—</div>
+      <h3>生成的调色板</h3>
+      <div class="sw" id="pxPal"></div>
+      <div class="mini">点击色块可复制 RGB 值</div>
+      <h3>像素画小贴士</h3>
+      <div class="mini">
+        · 分辨率越低越有复古味：<b>32–64</b> 像 GameBoy、<b>96–128</b> 像 SFC/GBA、<b>256+</b> 接近高清像素插画。<br>
+        · 想保留发光魂环的通透感：透明通道选「保留羽化」；<br>
+        想要硬朗的像素块：选「硬边」并调阈值。<br>
+        · 导出倍数只做整数最近邻放大，不会糊边。
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>素材来源</h3>
+      <div class="seg" id="pxSrc">
+        <button data-src="ring" class="on">当前魂环</button>
+        <button data-src="upload">上传图片</button>
+      </div>
+      <div class="drop" id="pxDrop">点击选择，或把图片拖进来（PNG 可保留透明通道）</div>
+      <input type="file" id="pxFile" accept="image/*" hidden>
+      <div class="mini" id="pxSrcInfo">来源：板块一当前调好的魂环</div>
+      <label class="chk"><input type="checkbox" id="pxAuto" checked> 自动同步板块一的配色改动</label>
+
+      <h3>像素分辨率</h3>
+      <div class="row">
+        <label>像素宽</label>
+        <input type="range" id="pxSize" min="8" max="512" step="1" value="128">
+        <input class="num" type="text" id="pxSizeN" value="128" spellcheck="false">
+      </div>
+      <div class="quick" id="pxSizeQ">
+        <button data-s="16">16</button><button data-s="32">32</button><button data-s="48">48</button>
+        <button data-s="64">64</button><button data-s="96">96</button><button data-s="128">128</button>
+        <button data-s="192">192</button><button data-s="256">256</button><button data-s="512">512</button>
+      </div>
+      <label class="chk" style="margin-top:10px"><input type="checkbox" id="pxSquare" checked> 锁定 1:1（取消后按原图比例换算高度）</label>
+      <div class="mini" id="pxSizeInfo">输出尺寸：<b>128 × 128</b></div>
+
+      <h3>像素化算法</h3>
+      <div class="pxlab">降采样方式</div>
+      <div class="seg small" id="pxMode">
+        <button data-mode="area" class="on">区域平均</button>
+        <button data-mode="nearest">最近邻</button>
+      </div>
+      <div class="row">
+        <label>调色板</label>
+        <input type="range" id="pxColors" min="2" max="256" step="1" value="32">
+        <span class="val" id="pxColorsV">32</span>
+      </div>
+      <div class="pxlab">抖动</div>
+      <div class="seg small" id="pxDither">
+        <button data-d="none">无</button>
+        <button data-d="fs" class="on">F-S</button>
+        <button data-d="b4">Bayer4</button>
+        <button data-d="b8">Bayer8</button>
+      </div>
+      <div class="row">
+        <label>抖动强度</label>
+        <input type="range" id="pxDAmt" min="0" max="150" value="75">
+        <span class="val" id="pxDAmtV">0.75</span>
+      </div>
+      <div class="pxlab">透明通道</div>
+      <div class="seg small" id="pxEdge">
+        <button data-e="hard" class="on">硬边</button>
+        <button data-e="keep">保留羽化</button>
+        <button data-e="levels">6 级</button>
+      </div>
+      <div class="row">
+        <label>透明阈值</label>
+        <input type="range" id="pxAlphaT" min="0" max="100" value="50">
+        <span class="val" id="pxAlphaTV">0.50</span>
+      </div>
+
+      <h3>色彩微调</h3>
+      <div class="row"><label>亮度</label><input type="range" id="pxBright" min="-100" max="100" value="0"><span class="val" id="pxBrightV">0</span></div>
+      <div class="row"><label>对比度</label><input type="range" id="pxCon" min="-100" max="100" value="0"><span class="val" id="pxConV">0</span></div>
+      <div class="row"><label>饱和度</label><input type="range" id="pxSat" min="-100" max="100" value="0"><span class="val" id="pxSatV">0</span></div>
+      <label class="chk"><input type="checkbox" id="pxOutline"> 轮廓描边（像素描线，凸显环形）</label>
+      <div class="picker" id="pxOutlineBox" style="opacity:.4;pointer-events:none">
+        <input type="color" id="pxOutlineC" value="#12131A">
+        <input type="text" id="pxOutlineH" value="#12131A" maxlength="7" spellcheck="false">
+      </div>
+
+      <h3>导出</h3>
+      <div class="pxlab">放大倍数（最近邻，保持硬像素边）</div>
+      <div class="seg small" id="pxScale">
+        <button data-k="1">1×</button><button data-k="2">2×</button><button data-k="4">4×</button>
+        <button data-k="8" class="on">8×</button><button data-k="16">16×</button>
+      </div>
+      <div class="btns">
+        <button class="btn primary" id="pxExport">导出像素 PNG</button>
+        <button class="btn ghost" id="pxExportAll">导出全部年限像素版</button>
+      </div>
+      <div class="stat" id="pxStat">就绪</div>
+    </div>
+
+  </div>
+  </section>
+
+  <section id="panel-mini" hidden>
+  <div class="phead"><i></i><span><b>迷你世界代码</b>：把板块二的像素画转成 Lua 脚本，粘进地图脚本组件，进游戏点击方块即用水泥块生成这幅画。</span></div>
+  <div class="grid">
+
+    <div class="card">
+      <h3>将要生成到游戏里的画面</h3>
+      <div class="stage checker" id="mwStage" style="padding:10px"><canvas id="mwPreview" width="128" height="128"></canvas></div>
+      <div class="mini" id="mwInfo" style="margin-top:8px">—</div>
+      <h3>怎么用到地图里</h3>
+      <div class="mini">
+        ① 在板块二把像素画调满意（分辨率 / 调色板 / 透明）；<br>
+        ② 本板块设好方块 ID 与生成参数，点「生成代码」；<br>
+        ③ 复制或下载 .lua，整个粘进地图脚本组件的脚本里；<br>
+        ④ 进游戏点一下任意方块，画就会以它为基准生成（默认从上方一格起）。<br>
+        <b>注意</b>：图片越大方块越多，建议 32–96 像素；生成时脚本会自动切飞行并跟随，避免远处区块不加载。
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>触发方式</h3>
+      <div class="pxlab">监听哪个事件</div>
+      <div class="seg small" id="mwTrig">
+        <button data-t="click" class="on">点击方块</button>
+        <button data-t="use">使用道具</button>
+      </div>
+      <div class="fld"><label>限定方块</label><input type="text" id="mwOnly" value="0"><small>点击模式：填方块 ID 则只有点到它才生成；0 = 不限</small></div>
+      <div class="pxlab">画框锚点</div>
+      <div class="seg small" id="mwAnchor">
+        <button data-a="block" class="on">被点的方块</button>
+        <button data-a="player">玩家位置</button>
+      </div>
+      <div class="fld"><label>偏移 X/Y/Z</label>
+        <input type="text" id="mwOffX" value="0"><input type="text" id="mwOffY" value="1"><input type="text" id="mwOffZ" value="0">
+        <small>画框左下角相对锚点的偏移，Y=1 表示从被点方块上方一格开始</small>
+      </div>
+
+      <h3>方块与朝向</h3>
+      <div class="fld"><label>方块 ID</label><input type="text" id="mwBlock" value="605"><small>605 = 水泥块，可用 PlaceBlock 的 color 参数直接上色</small></div>
+      <div class="fld"><label>朝向 face</label><input type="text" id="mwFace" value="0"><small>0 = 默认朝向，一般不用改</small></div>
+
+      <h3>摆放方式</h3>
+      <div class="pxlab">生成面</div>
+      <div class="seg small" id="mwPlane">
+        <button data-p="wall" class="on">竖直墙 X-Y</button>
+        <button data-p="ground">水平地 X-Z</button>
+      </div>
+      <label class="chk"><input type="checkbox" id="mwFlip" checked> 垂直翻转（图片 Y 向下，世界 Y 向上）</label>
+      <div class="row"><label>透明阈值</label><input type="range" id="mwAlpha" min="0" max="255" value="128"><span class="val" id="mwAlphaV">128</span></div>
+
+      <h3>代码优化</h3>
+      <div class="pxlab">数据格式</div>
+      <div class="seg small" id="mwFmt">
+        <button data-f="auto" class="on">自动选更小</button>
+        <button data-f="rect">矩形合并</button>
+        <button data-f="point">逐点</button>
+      </div>
+      <label class="chk"><input type="checkbox" id="mwPal" checked> 颜色改用调色板索引（代码更小，推荐）</label>
+      <div class="row"><label>颜色上限</label><input type="range" id="mwColors" min="2" max="256" value="256"><span class="val" id="mwColorsV">不限</span></div>
+
+      <h3>执行参数</h3>
+      <div class="fld"><label>每批方块</label><input type="text" id="mwBatch" value="50"></div>
+      <div class="fld"><label>批次间隔</label><input type="text" id="mwWait" value="0.05"><small>单位：秒</small></div>
+      <label class="chk"><input type="checkbox" id="mwFollow" checked> 自动切飞行并跟随生成点</label>
+      <div class="fld"><label>跟随视距</label><input type="text" id="mwView" value="8"></div>
+      <label class="chk"><input type="checkbox" id="mwClear"> 生成前把画框清空为空气（会破坏原有地形）</label>
+
+      <h3>统计</h3>
+      <div class="stat" id="mwStat">尚未生成</div>
+      <div class="mini" id="mwNote" style="margin-top:8px"></div>
+    </div>
+
+  </div>
+
+  <div class="card" style="margin-top:18px">
+    <h3>生成的 Lua 代码（Script 3.0 / Class API）</h3>
+    <div class="mwbar">
+      <button class="btn primary" id="mwGen">生成代码</button>
+      <button class="btn ghost" id="mwCopy">复制</button>
+      <button class="btn ghost" id="mwDown">下载 .lua</button>
+      <button class="btn ghost" id="mwImport">从代码导入预览</button>
+    </div>
+    <textarea class="code" id="mwCode" spellcheck="false" placeholder="点「生成代码」后代码会出现在这里；也可以把已有的 pixelData 代码粘进来，点「从代码导入预览」回看画面。"></textarea>
+  </div>
+  </section>
+</div>
+<script src="../assets/workshop.js"></script>
+</body>
+</html>
